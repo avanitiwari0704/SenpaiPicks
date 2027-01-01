@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Senpai Picks • Discover anime</title>
+<link rel="stylesheet" href="style.css">
+<header><nav>
+<button id="home" aria-label="Senpai Picks home"><svg viewBox="0 0 40 40" width="38" aria-hidden="true"><path fill="#ffca54" d="M3 5Q3 2 6 4L15 10Q20 8 25 10L34 4Q37 2 37 6V23Q37 36 20 36T3 23Z"/><path d="M9 19l6 3-6 2m22-5-6 3 6 2M16 27q4 5 8 0" fill="none" stroke="#111" stroke-width="2.6" stroke-linecap="round"/></svg>Senpai<span>Picks</span></button>
+<label><svg width="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6"/></svg><input type="search" id="search" aria-label="Search anime" placeholder="Search anime…"></label>
+<button id="list"><svg width="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 3h14v18l-7-5-7 5Z"/></svg>My List</button>
+<button class="gold" id="random"><svg width="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 6h3c6 0 8 12 14 12h3m-4-4 4 4-4 4M2 18h3q2 0 5-4m4-5q2-3 5-3h3m-4-4 4 4-4 4"/></svg>Surprise Me</button>
+</nav></header>
+<main>
+<section id="hero">
+<div id="art"></div>
+<article aria-live="polite">
+<strong>✦ &nbsp; SENPAI’S PICK</strong>
+<h1></h1><div id="meta"></div><p id="intro"></p>
+<div class="actions"><button class="gold" id="details">View details &nbsp; ↗</button><button id="save"></button></div>
+</article>
+<div id="controls"><button aria-label="Previous pick" id="prev">‹</button><output></output><button aria-label="Next pick" id="next">›</button></div>
+</section>
+<div id="filters" aria-label="Filter by mood"></div>
+<div class="browse"><select id="feed" aria-label="Browse catalog"><option value="popular">Popular</option><option value="current">Now airing</option><option value="latest">Latest releases</option><option value="added">Recently added</option><option value="upcoming">Upcoming</option><option value="old">Oldest first</option></select><select id="year" aria-label="Release year"><option value="">All years</option></select></div>
+<h2 aria-live="polite"></h2>
+<div id="grid"></div>
+<div role="status" id="status"></div><button id="more" class="gold" hidden>Load more</button>
+<footer>Anime information, ratings and artwork via <a href="https://kitsu.app">Kitsu</a>. My List is stored in this browser.</footer>
+</main>
+<dialog aria-labelledby="name"><button id="close" aria-label="Close">×</button><img alt=""><h2 id="name"></h2><div id="info"></div><p></p><div class="actions"><button id="add" class="gold"></button><a target="_blank" rel="noopener">Kitsu ↗</a></div></dialog>
+<script src="catalog.js"></script><script src="app.js"></script>
+</html>
